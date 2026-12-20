@@ -60,8 +60,8 @@ My-Portfolio/
 
 ## 📬 Connect With Me
 
-- **LinkedIn:** [Add your LinkedIn profile URL](https://www.linkedin.com/in/sathyashree-g-033045336/)
-- **GitHub:** [Add your GitHub profile URL](https://github.com/SathyashreeGunasekaran2007)
+- **LinkedIn:** [My LinkedIn profile URL](https://www.linkedin.com/in/sathyashree-g-033045336/)
+- **GitHub:** [My GitHub profile URL](https://github.com/SathyashreeGunasekaran2007)
 
 ## 🎯 Future Improvements
 
