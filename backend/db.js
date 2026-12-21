@@ -1,3 +1,7 @@
+require("dotenv").config();
+
+const { Pool } = require("pg");
+
 const pool = new Pool({
     host: process.env.DB_HOST,
     port: Number(process.env.DB_PORT),
@@ -8,3 +12,14 @@ const pool = new Pool({
         rejectUnauthorized: false
     }
 });
+
+pool.connect()
+    .then(client => {
+        console.log("Connected to Neon PostgreSQL successfully!");
+        client.release();
+    })
+    .catch(err => {
+        console.error("Database connection failed:", err.message);
+    });
+
+module.exports = pool;
